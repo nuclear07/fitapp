@@ -1,0 +1,28 @@
+﻿dart : Could not find an option 
+named "--no-pub".
+At line:1 char:1
++ dart analyze --no-pub 2>&1 | 
+Out-File -FilePath analyze_out.txt 
+-Enco ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotS 
+   pecified: (Could not find ...m  
+  ed "--no-pub".:String) [], Rem   
+ oteException
+    + FullyQualifiedErrorId : Nati 
+   veCommandError
+ 
+
+Usage: dart analyze [arguments] 
+[<directory>]
+-h, --help                   Print 
+this usage information.
+    --fatal-infos            Treat 
+info level issues as fatal.
+    --[no-]fatal-warnings    Treat 
+warning level issues as fatal.
+                             
+(defaults to on)
+
+Run "dart help" to see global 
+options.
